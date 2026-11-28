@@ -20,9 +20,14 @@ public partial class DialogueUI : Node
 	private float textShowSpeed = 0.04f;
 	private float pitchScale = 1.0f;
 	
+	// spaces in characters between "Beep" sounds
 	byte beepStep = 2; 
 	byte currentCharStep = 0;
-	// spaces in characters between "Beep" sounds
+	
+	// signals for use
+	[Signal] public delegate void ReplicaEndedEventHandler();
+	[Signal] public delegate void ReplicaStartedEventHandler();
+	
 	
 	public override void _Ready()
 	{
@@ -36,6 +41,7 @@ public partial class DialogueUI : Node
 	public async Task TypeText(string endText, float speed, float pitchScale, float soundScale)
 	{
 		GD.Print("Entered TypeText");
+		EmitSignal(SignalName.ReplicaStarted);
 		double VisibleRatioStep = 1.0 / endText.Length;
 		// calculates the step for V.R. changing  for each iteration
 		
@@ -53,7 +59,7 @@ public partial class DialogueUI : Node
 			
 			text.VisibleRatio += (float)VisibleRatioStep;
 			Beep();
-			timer.Start(0.075 / speed);
+			timer.Start(0.04 / speed);
 			
 			
 			await ToSignal(timer, Timer.SignalName.Timeout);
@@ -67,6 +73,7 @@ public partial class DialogueUI : Node
 				break;
 			}
 		}
+		EmitSignal(SignalName.ReplicaEnded);
 		
 		text.VisibleRatio = 1;
 		

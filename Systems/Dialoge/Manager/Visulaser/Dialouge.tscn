@@ -2,65 +2,10 @@
 
 [ext_resource type="Script" uid="uid://b22adgqgi8fvp" path="res://Systems/Dialoge/Manager/Visulaser/DialogueUI.cs" id="1_gc7sv"]
 [ext_resource type="Texture2D" uid="uid://dteqcrtl68al8" path="res://Systems/Dialoge/Manager/Visulaser/interfaceTexture.png" id="1_nkvc8"]
-[ext_resource type="Script" uid="uid://3wkhnpb0tya4" path="res://Systems/Dialoge/Resources/DialogueCharacter.cs" id="2_1vla4"]
 [ext_resource type="FontFile" uid="uid://d3mhar5x16bum" path="res://Systems/Dialoge/Retro Gaming.ttf" id="2_gc7sv"]
 [ext_resource type="Script" uid="uid://cqwg1mbm8v5nb" path="res://Systems/Dialoge/Manager/DialogueManager.cs" id="2_mvega"]
-[ext_resource type="Script" uid="uid://i6nfvu3kv436" path="res://Systems/Dialoge/Resources/DialogueLine.cs" id="3_70alm"]
-[ext_resource type="Script" uid="uid://c1gm6ob5ng08q" path="res://Systems/Dialoge/Resources/ToneModulation.cs" id="4_ir51o"]
-[ext_resource type="Script" uid="uid://3b1opgbrxn8r" path="res://Systems/Dialoge/Resources/Dialogue.cs" id="5_h2ldv"]
+[ext_resource type="Resource" uid="uid://cqocs6yeeoydq" path="res://Systems/Dialoge/Manager/Test.tres" id="2_sr744"]
 [ext_resource type="AudioStream" uid="uid://djcup5f7v2rus" path="res://Systems/Dialoge/BaseBeep.mp3" id="5_mvega"]
-
-[sub_resource type="Resource" id="Resource_hvahn"]
-script = ExtResource("2_1vla4")
-metadata/_custom_type_script = "uid://3wkhnpb0tya4"
-
-[sub_resource type="Resource" id="Resource_h14dw"]
-script = ExtResource("4_ir51o")
-metadata/_custom_type_script = "uid://c1gm6ob5ng08q"
-
-[sub_resource type="Resource" id="Resource_wu8bp"]
-script = ExtResource("3_70alm")
-Translations = PackedStringArray("Hello!")
-Character = SubResource("Resource_hvahn")
-Expression = "Test"
-tone = SubResource("Resource_h14dw")
-metadata/_custom_type_script = "uid://i6nfvu3kv436"
-
-[sub_resource type="Resource" id="Resource_q3rfo"]
-script = ExtResource("2_1vla4")
-metadata/_custom_type_script = "uid://3wkhnpb0tya4"
-
-[sub_resource type="Resource" id="Resource_odvgu"]
-script = ExtResource("4_ir51o")
-pitchScale = 1.7
-speedScale = 1.7
-volumeScale = 1.0
-metadata/_custom_type_script = "uid://c1gm6ob5ng08q"
-
-[sub_resource type="Resource" id="Resource_rut86"]
-script = ExtResource("3_70alm")
-Translations = PackedStringArray("This is a test replica!")
-Character = SubResource("Resource_q3rfo")
-Expression = "test"
-tone = SubResource("Resource_odvgu")
-metadata/_custom_type_script = "uid://i6nfvu3kv436"
-
-[sub_resource type="Resource" id="Resource_70alm"]
-script = ExtResource("2_1vla4")
-metadata/_custom_type_script = "uid://3wkhnpb0tya4"
-
-[sub_resource type="Resource" id="Resource_1vla4"]
-script = ExtResource("3_70alm")
-Translations = PackedStringArray("Bye!")
-Character = SubResource("Resource_70alm")
-Expression = "test"
-tone = SubResource("Resource_h14dw")
-metadata/_custom_type_script = "uid://i6nfvu3kv436"
-
-[sub_resource type="Resource" id="Resource_hhwf4"]
-script = ExtResource("5_h2ldv")
-Lines = [SubResource("Resource_wu8bp"), SubResource("Resource_rut86"), SubResource("Resource_1vla4")]
-metadata/_custom_type_script = "uid://3b1opgbrxn8r"
 
 [sub_resource type="Animation" id="Animation_406xj"]
 resource_name = "Dialogue_close"
@@ -121,7 +66,7 @@ _data = {
 offset = Vector2(-1, 0)
 transform = Transform2D(1, 0, 0, 1, -1, 0)
 script = ExtResource("2_mvega")
-test = SubResource("Resource_hhwf4")
+test = ExtResource("2_sr744")
 
 [node name="dialougeUI" type="Node" parent="." unique_id=865216211]
 script = ExtResource("1_gc7sv")

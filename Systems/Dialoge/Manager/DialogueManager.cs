@@ -21,17 +21,16 @@ public partial class DialogueManager : Node
 	{
 		GD.Print("Entered tree. \n ");
 		
-		UI = GetNode<DialogueUI>("dialougeUI");
-		
+		UI = GetNode<DialogueUI>("dialougeUI"); 
 		GD.Print("Starting dialogue...");
-		await StartDialogue(test); // test
+		
+		if (GetTree().CurrentScene is Node2D) await StartDialogue(test); // test
 	}
 	
 	public async Task StartDialogue(Dialogue dialogue) 
 	{
 		GD.Print("Dialogue started.");
-		UI.ShowDialogue();
-		GD.Print("Showing animation played.");
+		UI.ShowDialogue(); GD.Print("Showing animation played.");
 		
 		foreach (DialogueLine line in dialogue.Lines) {
 			GD.Print("Outputing text ", line);
