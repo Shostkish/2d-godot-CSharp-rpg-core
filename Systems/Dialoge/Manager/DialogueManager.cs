@@ -5,6 +5,7 @@ using System.Threading.Tasks;
 public partial class DialogueManager : Node
 {
 	public DialogueUI UI;
+	public TextureRect UIportrait;
 	
 	[Export]
 	public Dialogue test;
@@ -19,21 +20,19 @@ public partial class DialogueManager : Node
 	
 	public async override void _Ready() 
 	{
-		GD.Print("Entered tree. \n ");
 		
 		UI = GetNode<DialogueUI>("dialougeUI"); 
-		GD.Print("Starting dialogue...");
+		UIportrait = GetNode<TextureRect>("Window/Content/Portrait");
 		
-		if (GetTree().CurrentScene is Node2D) await StartDialogue(test); // test
+		await StartDialogue(test); // test
 	}
 	
 	public async Task StartDialogue(Dialogue dialogue) 
 	{
-		GD.Print("Dialogue started.");
-		UI.ShowDialogue(); GD.Print("Showing animation played.");
+		UI.ShowDialogue();
 		
 		foreach (DialogueLine line in dialogue.Lines) {
-			GD.Print("Outputing text ", line);
+			UIportrait.Texture = line.portrait;
 			await UI.TypeText(line.Translations[0], 
 			line.tone.speedScale,
 			line.tone.pitchScale, 
@@ -41,7 +40,6 @@ public partial class DialogueManager : Node
 		}
 		
 		UI.HideDialogue();
-		GD.Print("finishing");
 		return;
 	} 
 }

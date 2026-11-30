@@ -40,7 +40,6 @@ public partial class DialogueUI : Node
 	}
 	public async Task TypeText(string endText, float speed, float pitchScale, float soundScale)
 	{
-		GD.Print("Entered TypeText");
 		EmitSignal(SignalName.ReplicaStarted);
 		double VisibleRatioStep = 1.0 / endText.Length;
 		// calculates the step for V.R. changing  for each iteration
@@ -54,7 +53,6 @@ public partial class DialogueUI : Node
 		// sets data
 		
 		
-		GD.Print("Starting typing...");
 		for (int i = 0; i < endText.Length; i++) {
 			
 			text.VisibleRatio += (float)VisibleRatioStep;
@@ -65,11 +63,9 @@ public partial class DialogueUI : Node
 			await ToSignal(timer, Timer.SignalName.Timeout);
 			// typewriter effect
 			
-			GD.Print("Beep");
 			
 			if (skipDialouge == true) {
 				skipDialouge = false;
-				GD.Print("Skiped");
 				break;
 			}
 		}
@@ -77,13 +73,8 @@ public partial class DialogueUI : Node
 		
 		text.VisibleRatio = 1;
 		
-		GD.Print("Replica finished! \n",
-		 "Waiting for input...");
 		while (!skipDialouge) await ToSignal(GetTree(), SceneTree.SignalName.ProcessFrame);
 		skipDialouge = false;
-		
-		GD.Print("Input recived! \n", 
-		"Finished typing replica.");
 		
 		return;
 	}
@@ -95,7 +86,6 @@ public partial class DialogueUI : Node
 
 	public void ShowDialogue()
 	{
-		GD.Print("Animation method exists");
 		animations.Play("Dialogue_open");
 		return;
 	}

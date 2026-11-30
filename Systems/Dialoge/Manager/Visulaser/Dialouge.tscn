@@ -2,10 +2,42 @@
 
 [ext_resource type="Script" uid="uid://b22adgqgi8fvp" path="res://Systems/Dialoge/Manager/Visulaser/DialogueUI.cs" id="1_gc7sv"]
 [ext_resource type="Texture2D" uid="uid://dteqcrtl68al8" path="res://Systems/Dialoge/Manager/Visulaser/interfaceTexture.png" id="1_nkvc8"]
+[ext_resource type="Script" uid="uid://i6nfvu3kv436" path="res://Systems/Dialoge/Resources/DialogueLine.cs" id="2_17ojo"]
 [ext_resource type="FontFile" uid="uid://d3mhar5x16bum" path="res://Systems/Dialoge/Retro Gaming.ttf" id="2_gc7sv"]
 [ext_resource type="Script" uid="uid://cqwg1mbm8v5nb" path="res://Systems/Dialoge/Manager/DialogueManager.cs" id="2_mvega"]
-[ext_resource type="Resource" uid="uid://cqocs6yeeoydq" path="res://Systems/Dialoge/Manager/Test.tres" id="2_sr744"]
+[ext_resource type="Script" uid="uid://3b1opgbrxn8r" path="res://Systems/Dialoge/Resources/Dialogue.cs" id="3_co0hj"]
+[ext_resource type="Script" uid="uid://c1gm6ob5ng08q" path="res://Systems/Dialoge/Resources/ToneModulation.cs" id="4_co0hj"]
 [ext_resource type="AudioStream" uid="uid://djcup5f7v2rus" path="res://Systems/Dialoge/BaseBeep.mp3" id="5_mvega"]
+
+[sub_resource type="Resource" id="Resource_17ojo"]
+script = ExtResource("4_co0hj")
+metadata/_custom_type_script = "uid://c1gm6ob5ng08q"
+
+[sub_resource type="Resource" id="Resource_6v1po"]
+script = ExtResource("2_17ojo")
+Translations = PackedStringArray("No text")
+portrait = ExtResource("1_nkvc8")
+tone = SubResource("Resource_17ojo")
+metadata/_custom_type_script = "uid://i6nfvu3kv436"
+
+[sub_resource type="Resource" id="Resource_co0hj"]
+script = ExtResource("4_co0hj")
+metadata/_custom_type_script = "uid://c1gm6ob5ng08q"
+
+[sub_resource type="Resource" id="Resource_1vla4"]
+script = ExtResource("2_17ojo")
+Translations = PackedStringArray("No text")
+portrait = ExtResource("1_nkvc8")
+tone = SubResource("Resource_co0hj")
+metadata/_custom_type_script = "uid://i6nfvu3kv436"
+
+[sub_resource type="Resource" id="Resource_ir3x6"]
+script = ExtResource("3_co0hj")
+Lines = [SubResource("Resource_6v1po"), SubResource("Resource_1vla4")]
+metadata/_custom_type_script = "uid://3b1opgbrxn8r"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_1vla4"]
+load_path = "res://.godot/imported/interfaceTexture.png-61eb674ff59578feb4ac0c72fd741c02.ctex"
 
 [sub_resource type="Animation" id="Animation_406xj"]
 resource_name = "Dialogue_close"
@@ -66,7 +98,7 @@ _data = {
 offset = Vector2(-1, 0)
 transform = Transform2D(1, 0, 0, 1, -1, 0)
 script = ExtResource("2_mvega")
-test = ExtResource("2_sr744")
+test = SubResource("Resource_ir3x6")
 
 [node name="dialougeUI" type="Node" parent="." unique_id=865216211]
 script = ExtResource("1_gc7sv")
@@ -115,7 +147,7 @@ size_flags_horizontal = 4
 size_flags_vertical = 4
 offset_transform_enabled = true
 offset_transform_scale = Vector2(0.885, 0.885)
-texture = ExtResource("1_nkvc8")
+texture = SubResource("CompressedTexture2D_1vla4")
 metadata/_edit_lock_ = true
 
 [node name="Text" type="RichTextLabel" parent="Window/Content" unique_id=1056651867]
