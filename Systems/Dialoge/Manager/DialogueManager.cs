@@ -32,13 +32,17 @@ public partial class DialogueManager : Node
 		UI.ShowDialogue();
 		
 		foreach (DialogueLine line in dialogue.Lines) {
-			UIportrait.Texture = line.portrait;
-			await UI.TypeText(line.Translations[0], 
-			line.tone.speedScale,
-			line.tone.pitchScale, 
-			line.tone.volumeScale);
+			
+			if (line.portrait != null) UIportrait.Texture = line.portrait;
+			
+			if (line.translations.Length != 0) 
+			{
+				await UI.TypeText(line.translations[0], 
+				line.tone.speedScale,
+				line.tone.pitchScale, 
+				line.tone.volumeScale);
+			}
 		}
-		
 		UI.HideDialogue();
 		return;
 	} 
