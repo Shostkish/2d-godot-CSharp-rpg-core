@@ -3,15 +3,15 @@ The core consists of mostly independent modules, each performing its own functio
 
 More details in each script's header.
 
-Dialouge engine:
+Dialogue engine:
 	scripts:
-		DialogueUI -- responsible for visulasing text, such as playing show/hide animations, outputing
+		DialogueUI -- responsible for visualizing text, such as playing show/hide animations, outputting
 			text, plaing sounds etc.
-		DialougueManager -- manages DialogueUI methods, handles translation, and primarily works with text.
+		DialogueManager -- manages DialogueUI methods, handles translation, and primarily works with text.
 	resources:
 		DialogueLine -- the basic unit of dialogue construction consists of Translations list, character,
 			emotion, and Tone modulation 
 		ToneModulation -- used for different intonations during typewriter effect, so it helps 
-			to represent some emotions in replicas.  Consists of pitch scale(pitchScale), typying speed scale(speedScale) and volume scale(volumeScale).
+			to represent some emotions in lines.  Consists of pitch scale(pitchScale), typying speed scale(speedScale) and volume scale(volumeScale).
 		Dialogue -- Full dialogue, just a list of DialogueLine`s, 
 			as DialogueLine already contains all necessary info.
