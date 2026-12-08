@@ -15,7 +15,11 @@ config/features=PackedStringArray("4.7", "C#", "Forward Plus")
 
 [autoload]
 
-DialougeUI="*uid://bbqgvqxoyigew"
+Dialogue="*uid://bbqgvqxoyigew"
+
+[debug]
+
+settings/stdout/print_fps=true
 
 [display]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dteqcrtl68al8"
-path="res://.godot/imported/interfaceTexture.png-61eb674ff59578feb4ac0c72fd741c02.ctex"
+path="res://.godot/imported/interfaceTexture.png-8219c91fd4ba5e34aff0f2596c6e8993.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Systems/Dialoge/Manager/Visulaser/interfaceTexture.png"
-dest_files=["res://.godot/imported/interfaceTexture.png-61eb674ff59578feb4ac0c72fd741c02.ctex"]
+source_file="res://Systems/Dialogue/Manager/Visualizer/interfaceTexture.png"
+dest_files=["res://.godot/imported/interfaceTexture.png-8219c91fd4ba5e34aff0f2596c6e8993.ctex"]
 
 [params]
 

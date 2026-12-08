@@ -3,12 +3,12 @@
 importer="font_data_dynamic"
 type="FontFile"
 uid="uid://d3mhar5x16bum"
-path="res://.godot/imported/Retro Gaming.ttf-64317f681994ab0460f960acb6ea688f.fontdata"
+path="res://.godot/imported/Retro Gaming.ttf-2fca584ea431b3f7f206eeb45ff70e0b.fontdata"
 
 [deps]
 
-source_file="res://Systems/Dialoge/Retro Gaming.ttf"
-dest_files=["res://.godot/imported/Retro Gaming.ttf-64317f681994ab0460f960acb6ea688f.fontdata"]
+source_file="res://Systems/Dialogue/Retro Gaming.ttf"
+dest_files=["res://.godot/imported/Retro Gaming.ttf-2fca584ea431b3f7f206eeb45ff70e0b.fontdata"]
 
 [params]
 

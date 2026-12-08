@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://bjh26frrn3f08"]
+
+[ext_resource type="Script" uid="uid://ce2mtrsweadie" path="res://Systems/World/Player/Player.cs" id="1_3omit"]
+[ext_resource type="Texture2D" uid="uid://di6adlvhf0u5p" path="res://Systems/World/Player/Textures/Playertexture.png" id="2_eg5xh"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_y3t4o"]
+size = Vector2(102, 102)
+
+[node name="PlayerScene" type="CharacterBody2D" unique_id=478603891 node_paths=PackedStringArray("texture", "hitbox", "camera", "Audio")]
+motion_mode = 1
+script = ExtResource("1_3omit")
+texture = NodePath("BaseTexture")
+hitbox = NodePath("CollisionShape2D")
+camera = NodePath("Camera2D")
+Audio = NodePath("AudioManager")
+metadata/_edit_pinned_properties_ = [&"texture", &"hitbox", &"camera", &"Audio"]
+
+[node name="BaseTexture" type="Sprite2D" parent="." unique_id=330854835]
+texture = ExtResource("2_eg5xh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1321372488]
+shape = SubResource("RectangleShape2D_y3t4o")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=868241512]
+
+[node name="AudioManager" type="AudioStreamPlayer" parent="." unique_id=957881332]
