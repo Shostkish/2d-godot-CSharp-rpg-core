@@ -1,10 +1,16 @@
-basic game core for 2d RPG games on godot, written on C#
+2D RPG Core
 
-Cгrrent functional:
-	 - Dialogue System (UNFINISHED):
-		- Text output (UNFINISHED):
-			Typewriter effect with sounds,
-			Intonations,
-		dialogue manager (UNFINISHED),
+A basic core for 2D RPG games, written in C# using Godot.
 
-Currently in development, and for the time being, it is not available for use
+Current functionality
+
+- Dialogue System (unfinished)
+  - Typewriter text effect
+  - Typing sounds
+  - Tone modulation (pitch, speed and volume)
+  - Dialogue management
+  - Translation data support
+
+Development status
+
+Currently under development and not yet ready for use.
