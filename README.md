@@ -9,7 +9,7 @@ Current functionality
   - Typing sounds
   - Tone modulation (pitch, speed and volume)
   - Dialogue management
-  - Translation data support
+  - Translation data support (not finished)
 
 Development status
 
