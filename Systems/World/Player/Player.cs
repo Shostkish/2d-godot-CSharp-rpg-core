@@ -12,11 +12,6 @@ public partial class Player : CharacterBody2D
 	public bool movementBlocked = false;
 	public float Speed = 200f;
 	
-	public override void _Ready() {
-		DisplayServer.WindowSetVsyncMode(DisplayServer.VSyncMode.Disabled);
-		Engine.MaxFps = 0;
-	}
-	
 	public override void _PhysicsProcess(double delta)
 	{
 		Vector2 direction = Input.GetVector(

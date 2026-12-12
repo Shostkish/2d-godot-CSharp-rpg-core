@@ -3,7 +3,9 @@ using Godot;
 [GlobalClass]
 public partial class DialogueLine : Resource
 {
-	[Export] public string[] translations { get; set; } = []; // list of translations
+	[Export] public string text { get; set; } = "";
+	
+	[ExportGroup("Media")]
 	[Export] public Texture2D portrait { get; set; }
 	[Export] public AudioStream sound { get; set; } // typing sound
 	
