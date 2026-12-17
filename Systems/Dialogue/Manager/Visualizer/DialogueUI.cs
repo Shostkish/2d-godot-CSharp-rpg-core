@@ -2,7 +2,7 @@ using Godot;
 using System;
 using System.Threading.Tasks;
 
-namespace Core;
+namespace Core.DialogueSystem;
 
 public partial class DialogueUI : Node
 {
@@ -23,6 +23,7 @@ public partial class DialogueUI : Node
 	// spaces in characters between "Beep" sounds
 	int beepStep = 2; 
 	int currentCharStep = 0;
+	
 	
 	
 	public async Task TypeText(string endText, float speed, float pitchScale, float soundScale)

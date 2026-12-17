@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://irocd6ovdkli"]
+
+[ext_resource type="Script" uid="uid://doyirb0moo1wr" path="res://PlayerSpawner.cs" id="1_eu0or"]
+[ext_resource type="PackedScene" uid="uid://bjh26frrn3f08" path="res://Systems/World/Player/Player.tscn" id="2_vl4f7"]
+
+[node name="PlayerSpawner" type="Node2D" unique_id=430963627]
+script = ExtResource("1_eu0or")
+player = ExtResource("2_vl4f7")
+metadata/_edit_pinned_properties_ = [&"player"]

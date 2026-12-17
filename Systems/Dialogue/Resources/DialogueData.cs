@@ -1,5 +1,7 @@
 using Godot;
 
+namespace Core.DialogueSystem;
+
 [GlobalClass]
 public partial class DialogueData : Resource
 {

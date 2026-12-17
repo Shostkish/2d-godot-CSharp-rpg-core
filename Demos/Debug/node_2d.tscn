@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://bklio41maxkvh"]
+
+[ext_resource type="Script" uid="uid://doyirb0moo1wr" path="res://PlayerSpawner.cs" id="1_sr5f4"]
+[ext_resource type="Texture2D" uid="uid://dteqcrtl68al8" path="res://Systems/Dialogue/Manager/Visualizer/interfaceTexture.png" id="2_faah7"]
+
+[node name="Node2D" type="Node2D" unique_id=543478801]
+
+[node name="PlayerSpawner" type="Node2D" parent="." unique_id=30218487]
+position = Vector2(524, 324)
+script = ExtResource("1_sr5f4")
+metadata/_custom_type_script = "uid://doyirb0moo1wr"
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1939350038]
+offset_left = -12901.0
+offset_top = -12447.0
+offset_right = 12579.0
+offset_bottom = 12477.0
+color = Color(0, 0, 0, 1)
+
+[node name="Parallax2D4" type="Parallax2D" parent="." unique_id=1662286360]
+modulate = Color(0.70131457, 0.70131457, 0.70131457, 1)
+scroll_scale = Vector2(0.1, 0.1)
+repeat_size = Vector2(25, 25)
+repeat_times = 342
+
+[node name="InterfaceTexture" type="Sprite2D" parent="Parallax2D4" unique_id=1521466608]
+modulate = Color(0.25275362, 0.25275353, 0.25275367, 1)
+position = Vector2(-301.25, -239.99193)
+scale = Vector2(0.060747497, 0.055924095)
+texture = ExtResource("2_faah7")
+
+[node name="Parallax2D3" type="Parallax2D" parent="." unique_id=1397402932]
+modulate = Color(0.70131457, 0.70131457, 0.70131457, 1)
+scroll_scale = Vector2(0.25, 0.25)
+repeat_size = Vector2(75, 75)
+repeat_times = 100
+
+[node name="InterfaceTexture" type="Sprite2D" parent="Parallax2D3" unique_id=1052182626]
+modulate = Color(0.4075654, 0.40756536, 0.40756533, 1)
+position = Vector2(-279.375, -221.29839)
+scale = Vector2(0.15654212, 0.15149236)
+texture = ExtResource("2_faah7")
+
+[node name="Parallax2D2" type="Parallax2D" parent="." unique_id=1655822963]
+modulate = Color(0.5163938, 0.5163938, 0.5163937, 1)
+scroll_scale = Vector2(0.5, 0.5)
+repeat_size = Vector2(125, 125)
+repeat_times = 100
+
+[node name="InterfaceTexture" type="Sprite2D" parent="Parallax2D2" unique_id=25019455]
+position = Vector2(-217, -166)
+scale = Vector2(0.43574762, 0.43574762)
+texture = ExtResource("2_faah7")
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=82676047]
+scroll_scale = Vector2(0.75, 0.75)
+repeat_size = Vector2(250, 250)
+repeat_times = 100
+
+[node name="InterfaceTexture" type="Sprite2D" parent="Parallax2D" unique_id=2068769240]
+position = Vector2(-137, -123)
+texture = ExtResource("2_faah7")

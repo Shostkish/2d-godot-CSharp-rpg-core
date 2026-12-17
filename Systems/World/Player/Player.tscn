@@ -22,5 +22,7 @@ texture = ExtResource("2_eg5xh")
 shape = SubResource("RectangleShape2D_y3t4o")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=868241512]
+position_smoothing_enabled = true
+position_smoothing_speed = 9.775
 
 [node name="AudioManager" type="AudioStreamPlayer" parent="." unique_id=957881332]
